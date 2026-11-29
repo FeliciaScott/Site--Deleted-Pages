@@ -1,0 +1,2213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Primary Meta Tags -->
+<title>PathKeeper | Strategist &amp; Startup Intelligence Center</title>
+<meta name="description" content="Develop strategic thinking, analyze systems, validate startup ideas, and research programs and funding. Includes an Idea Validation Analyzer, Startup Readiness Checklist, and practical decision tools.">
+<meta name="keywords" content="strategic thinking, startup intelligence, idea validation, startup accelerator, incubator, funding research, decision architecture, cognitive systems, PathKeeper, business setup, risk assessment, startup readiness checklist">
+<meta name="author" content="PathKeeper">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph / Social Media -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="PathKeeper | Strategist &amp; Startup Intelligence Center">
+<meta property="og:description" content="Think deeper, build with evidence. Strategic learning, opportunity research, and venture development tools for informed decision-making.">
+<meta property="og:site_name" content="PathKeeper">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PathKeeper | Strategist &amp; Startup Intelligence Center">
+<meta name="twitter:description" content="Analyze systems, validate ideas, and research startup programs and funding with practical decision tools.">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --cream: #F7F2E8;
+  --cream-dark: #EEE3D1;
+  --cream-deep: #E2D2B9;
+  --brown: #49352A;
+  --brown-mid: #674C3B;
+  --brown-light: #8B6A50;
+  --blue: #294F6D;
+  --blue-mid: #3D6F91;
+  --blue-light: #729BB5;
+  --blue-pale: #DCEAF1;
+  --green: #54745B;
+  --white: #FFFFFF;
+  --ink: #302820;
+  --muted: #71675E;
+  --line: rgba(73,53,42,.16);
+  --shadow: 0 12px 35px rgba(54,42,31,.09);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Accessibility: Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.65;
+}
+
+a {
+  color: inherit;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Accessibility: Skip link */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  background: var(--blue);
+  color: var(--white);
+  padding: 12px 20px;
+  border-radius: 0 0 6px 6px;
+  font-weight: 800;
+  font-size: 14px;
+  z-index: 9999;
+  text-decoration: none;
+  transition: top 0.2s;
+}
+.skip-link:focus {
+  top: 0;
+}
+
+/* Accessibility: Visible focus indicators */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--blue-mid);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* TOP NAVIGATION */
+
+.topbar {
+  background: var(--brown);
+  padding: 14px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  color: var(--cream);
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.topbar-note {
+  color: #E7D8C5;
+  font-size: .78rem;
+  letter-spacing: .04em;
+}
+
+.quick-nav {
+  background: var(--blue);
+  padding: 13px 5%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  justify-content: center;
+}
+
+.quick-nav a {
+  color: var(--white);
+  text-decoration: none;
+  padding: 9px 14px;
+  border: 1px solid rgba(255,255,255,.24);
+  border-radius: 7px;
+  font-size: .8rem;
+  font-weight: 700;
+  transition: .2s ease;
+}
+
+.quick-nav a:hover {
+  background: var(--cream);
+  color: var(--blue);
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 78px 7%;
+  background:
+    radial-gradient(circle at 88% 12%, rgba(220,234,241,.35), transparent 28%),
+    linear-gradient(125deg, var(--blue), #1F3D56 65%, var(--brown));
+  color: var(--cream);
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(247,242,232,.13);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero::before {
+  width: 430px;
+  height: 430px;
+  right: -150px;
+  top: -190px;
+}
+
+.hero::after {
+  width: 270px;
+  height: 270px;
+  right: -65px;
+  top: -110px;
+}
+
+.hero-inner {
+  max-width: 1150px;
+  margin: auto;
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  color: #DCEAF1;
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  margin-bottom: 17px;
+}
+
+.hero h1 {
+  max-width: 850px;
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  line-height: 1.04;
+  letter-spacing: -.045em;
+}
+
+.hero h1 span {
+  color: #E7C8A6;
+}
+
+.hero p {
+  max-width: 760px;
+  margin-top: 22px;
+  color: #E5EAF0;
+  font-size: 1.08rem;
+}
+
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 26px;
+}
+
+.hero-tags span {
+  padding: 7px 12px;
+  border: 1px solid rgba(255,255,255,.27);
+  border-radius: 30px;
+  color: var(--cream);
+  font-size: .73rem;
+  letter-spacing: .04em;
+}
+
+/* MICRO ACTION FEATURE */
+
+.feature-wrap {
+  max-width: 1150px;
+  padding: 0 22px;
+  margin: -28px auto 0;
+  position: relative;
+  z-index: 3;
+}
+
+.feature-card {
+  background: var(--cream);
+  border: 1px solid var(--cream-deep);
+  border-left: 7px solid var(--blue-mid);
+  border-radius: 12px;
+  padding: 25px 28px;
+  box-shadow: var(--shadow);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+.feature-copy {
+  flex: 1 1 340px;
+}
+
+.feature-label {
+  color: var(--blue-mid);
+  font-size: .7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .14em;
+  margin-bottom: 5px;
+}
+
+.feature-card h2 {
+  color: var(--brown);
+  font-size: 1.4rem;
+  margin-bottom: 5px;
+}
+
+.feature-card p {
+  color: var(--muted);
+  font-size: .9rem;
+  max-width: 650px;
+}
+
+/* BUTTONS */
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  border-radius: 7px;
+  padding: 12px 17px;
+  text-decoration: none;
+  font-size: .85rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(35,40,45,.14);
+}
+
+.btn-primary {
+  background: var(--blue);
+  color: var(--white);
+}
+
+.btn-brown {
+  background: var(--brown);
+  color: var(--cream);
+}
+
+.btn-light {
+  background: var(--blue-pale);
+  color: var(--blue);
+  border: 1px solid #BED3DF;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--blue);
+  border: 1px solid var(--blue-mid);
+}
+
+.btn-green {
+  background: var(--green);
+  color: var(--white);
+}
+
+.btn-small {
+  padding: 9px 13px;
+  font-size: .78rem;
+}
+
+/* PAGE CONTAINER */
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+  padding: 48px 22px 70px;
+}
+
+.section {
+  margin-top: 65px;
+  scroll-margin-top: 20px;
+}
+
+.section-heading {
+  margin-bottom: 23px;
+}
+
+.section-kicker {
+  color: var(--blue-mid);
+  font-size: .7rem;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  font-weight: 800;
+  margin-bottom: 7px;
+}
+
+.section-heading h2 {
+  color: var(--brown);
+  font-size: clamp(1.7rem, 3vw, 2.45rem);
+  line-height: 1.2;
+}
+
+.section-heading p {
+  color: var(--muted);
+  max-width: 760px;
+  margin-top: 9px;
+}
+
+/* PRINCIPLE PANEL */
+
+.principle-panel {
+  background: var(--blue-pale);
+  border: 1px solid #C6DCE7;
+  border-radius: 12px;
+  padding: 28px;
+  margin-top: 35px;
+}
+
+.principle-panel .label {
+  color: var(--blue);
+  font-size: .7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .14em;
+}
+
+.principle-panel h2 {
+  color: var(--brown);
+  font-size: clamp(1.3rem, 2.6vw, 2rem);
+  margin: 9px 0;
+  max-width: 850px;
+}
+
+.principle-panel p {
+  color: #5F625F;
+  max-width: 850px;
+}
+
+/* GRIDS AND CARDS */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 17px;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 23px;
+  box-shadow: 0 5px 17px rgba(54,42,31,.045);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  transition: .22s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow);
+  border-color: rgba(61,111,145,.38);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.number {
+  color: var(--blue-mid);
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+
+.badge {
+  background: var(--cream-dark);
+  color: var(--brown-mid);
+  border-radius: 30px;
+  padding: 5px 10px;
+  font-size: .68rem;
+  font-weight: 800;
+}
+
+.card h3 {
+  color: var(--brown);
+  font-size: 1.12rem;
+  line-height: 1.3;
+  margin-bottom: 9px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: .88rem;
+  margin-bottom: 17px;
+}
+
+.card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 8px;
+  color: var(--blue);
+  text-decoration: none;
+  font-size: .83rem;
+  font-weight: 800;
+}
+
+.card-link:hover {
+  color: var(--brown-light);
+}
+
+.card-resource {
+  margin-top: auto;
+  color: var(--green);
+  font-size: .78rem;
+  font-weight: 800;
+}
+
+/* STRATEGIC DIVIDER */
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 65px 0 30px;
+  color: var(--brown-mid);
+  font-size: .75rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: var(--cream-deep);
+}
+
+/* STARTUP INTRO */
+
+.startup-intro {
+  display: grid;
+  grid-template-columns: 1.3fr .7fr;
+  gap: 18px;
+}
+
+.intro-main {
+  background: var(--blue);
+  color: var(--cream);
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.intro-main h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.intro-main p {
+  color: #E4EDF2;
+  max-width: 700px;
+}
+
+.intro-side {
+  background: var(--cream-dark);
+  border: 1px solid var(--cream-deep);
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.intro-side h3 {
+  color: var(--brown);
+  margin-bottom: 10px;
+}
+
+.intro-side ul {
+  padding-left: 19px;
+  color: var(--muted);
+  font-size: .87rem;
+}
+
+.intro-side li {
+  margin: 5px 0;
+}
+
+/* PROCESS STEPS */
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 15px;
+}
+
+.step-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 21px;
+}
+
+.step-number {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--blue-pale);
+  color: var(--blue);
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+
+.step-card h3 {
+  color: var(--brown);
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.step-card p {
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+/* ANALYZER */
+
+.analyzer {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 28px;
+  box-shadow: var(--shadow);
+}
+
+.analyzer-intro {
+  color: var(--muted);
+  font-size: .9rem;
+  max-width: 800px;
+  margin-bottom: 22px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 17px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field.full {
+  grid-column: 1 / -1;
+}
+
+.field label {
+  color: var(--brown);
+  font-size: .82rem;
+  font-weight: 800;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  border: 1px solid #D8CBB9;
+  border-radius: 7px;
+  background: #FFFEFC;
+  padding: 11px 12px;
+  color: var(--ink);
+  outline: none;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--blue-mid);
+  box-shadow: 0 0 0 3px rgba(61,111,145,.12);
+}
+
+.field textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.analyzer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.result-panel {
+  display: none;
+  margin-top: 25px;
+  background: var(--blue-pale);
+  border: 1px solid #C4D9E4;
+  border-radius: 10px;
+  padding: 23px;
+}
+
+.result-panel.show {
+  display: block;
+}
+
+.result-panel h3 {
+  color: var(--blue);
+  margin-bottom: 8px;
+}
+
+.result-score {
+  font-size: 2.5rem;
+  color: var(--brown);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 8px 0;
+}
+
+.result-panel p,
+.result-panel li {
+  color: #56616A;
+  font-size: .88rem;
+}
+
+.result-panel ul {
+  padding-left: 20px;
+  margin: 10px 0;
+}
+
+/* PROGRAMS */
+
+.program-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.program-card h3 {
+  color: var(--brown);
+  margin-bottom: 8px;
+}
+
+.program-card p {
+  color: var(--muted);
+  font-size: .86rem;
+  margin-bottom: 14px;
+}
+
+.program-card a {
+  color: var(--blue);
+  font-size: .82rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.program-card a:hover {
+  text-decoration: underline;
+}
+
+/* SETUP AND RISK */
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 16px;
+}
+
+.info-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 22px;
+}
+
+.info-card h3 {
+  color: var(--blue);
+  margin-bottom: 9px;
+}
+
+.info-card p {
+  color: var(--muted);
+  font-size: .87rem;
+}
+
+.info-card ul {
+  padding-left: 19px;
+  color: var(--muted);
+  font-size: .85rem;
+  margin-top: 9px;
+}
+
+.info-card li {
+  margin: 5px 0;
+}
+
+/* CHECKLIST */
+
+.checklist-panel {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 27px;
+}
+
+.checklist-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.checklist-top h3 {
+  color: var(--brown);
+}
+
+.progress-track {
+  width: 100%;
+  height: 11px;
+  background: var(--cream-dark);
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 19px;
+}
+
+.progress-fill {
+  width: 0%;
+  height: 100%;
+  background: var(--green);
+  border-radius: 20px;
+  transition: width .25s ease;
+}
+
+.checklist {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 11px;
+}
+
+.check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px;
+  background: #FBF8F2;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  color: var(--ink);
+  font-size: .86rem;
+}
+
+.check-item input {
+  margin-top: 5px;
+  accent-color: var(--green);
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+}
+
+.checklist-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.progress-text {
+  color: var(--muted);
+  font-size: .8rem;
+  font-weight: 700;
+}
+
+/* APPLICATION PREPARATION */
+
+.application-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 16px;
+}
+
+.application-card {
+  background: var(--cream-dark);
+  border: 1px solid var(--cream-deep);
+  border-radius: 10px;
+  padding: 21px;
+}
+
+.application-card h3 {
+  color: var(--brown);
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
+
+.application-card p {
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+/* STRATEGIC CLOSING */
+
+.closing {
+  background: linear-gradient(125deg, var(--brown), #5C4434);
+  color: var(--cream);
+  padding: 42px;
+  border-radius: 13px;
+  margin-top: 65px;
+}
+
+.closing-label {
+  color: #E7C8A6;
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+
+.closing h2 {
+  font-size: clamp(1.5rem, 3vw, 2.35rem);
+  max-width: 850px;
+  line-height: 1.25;
+  margin: 12px 0;
+}
+
+.closing p {
+  color: #E8DED2;
+  max-width: 800px;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--brown);
+  color: #E7D8C5;
+  padding: 25px 20px;
+  text-align: center;
+  font-size: .78rem;
+}
+
+footer strong {
+  color: var(--cream);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .grid,
+  .steps-grid,
+  .application-grid {
+    grid-template-columns: repeat(2, minmax(0,1fr));
+  }
+
+  .startup-intro {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 58px 23px 65px;
+  }
+
+  .container {
+    padding: 35px 15px 50px;
+  }
+
+  .grid,
+  .steps-grid,
+  .info-grid,
+  .application-grid,
+  .form-grid,
+  .checklist {
+    grid-template-columns: 1fr;
+  }
+
+  .field.full {
+    grid-column: auto;
+  }
+
+  .feature-card {
+    padding: 21px;
+  }
+
+  .analyzer,
+  .checklist-panel {
+    padding: 19px;
+  }
+
+  .closing {
+    padding: 28px 22px;
+  }
+
+  .quick-nav {
+    justify-content: flex-start;
+  }
+
+  .btn, .btn-small {
+    min-height: 44px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Accessibility: Skip to main content link -->
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<header class="topbar" role="banner">
+  <div class="brand">PathKeeper</div>
+  <div class="topbar-note">Strategic Learning · Opportunity Research · Venture Development</div>
+</header>
+
+<!-- MICRO ACTION DECISION SYSTEM IS THE FIRST NAVIGATION BUTTON -->
+<nav class="quick-nav" aria-label="Main navigation">
+  <a href="https://sites.google.com/view/pathkeeper/not-sure-micro-action-decision-system"
+     target="_blank" rel="noopener noreferrer">
+    Micro Action Decision System →
+  </a>
+  <a href="#strategist">Strategist Intelligence</a>
+  <a href="#startup">Startup Development</a>
+  <a href="#idea-analyzer">Validate an Idea</a>
+  <a href="#programs">Programs &amp; Funding</a>
+  <a href="#readiness">Readiness Checklist</a>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="hero-inner">
+    <div class="eyebrow">Pre-Commitment Strategy: How to Lock In Your Goals &amp; Beat Procrastination </div>
+
+    <h1 id="hero-heading">
+      Think Deeper.<br>
+      <span>Build With Evidence.</span>
+    </h1>
+
+    <p>
+      Pre-Commitment Strategy: How to Lock In Your Goals &amp; Beat Procrastination     </p>
+
+    <div class="hero-tags" role="list" aria-label="Core capability areas">
+      <span role="listitem">Decision Intelligence</span>
+      <span role="listitem">Strategic Thinking</span>
+      <span role="listitem">Idea Validation</span>
+      <span role="listitem">Startup Programs</span>
+      <span role="listitem">Funding Research</span>
+      <span role="listitem">Evidence-Based Action</span>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED MICRO ACTION BUTTON -->
+
+<div class="feature-wrap">
+  <div class="feature-card">
+    <div class="feature-copy">
+      <div class="feature-label">Start with a practical decision</div>
+      <h2>Micro Action Decision System</h2>
+      <p>
+        Break a large objective into a smaller, testable action. Use the
+        system to move from uncertainty toward a specific next step.
+      </p>
+    </div>
+
+    <a class="btn btn-primary"
+       href="https://sites.google.com/view/pathkeeper/not-sure-micro-action-decision-system"
+       target="_blank" rel="noopener noreferrer">
+      Open Micro Action Decision System →
+    </a>
+  </div>
+</div>
+
+<main class="container" id="main-content">
+
+<!-- CORE PRINCIPLE -->
+
+<section class="principle-panel" aria-labelledby="principle-heading">
+  <div class="label">Core Principle</div>
+  <h2 id="principle-heading">Don't just react to events. Learn to analyze the system behind them.</h2>
+  <p>
+    Strong decisions require more than enthusiasm. They require an
+    understanding of patterns, constraints, resources, risks, timing,
+    alternatives, and the evidence needed to decide what should happen next.
+  </p>
+</section>
+
+<!-- STRATEGIST INTELLIGENCE HUB -->
+
+<section class="section" id="strategist" aria-labelledby="strategist-heading">
+  <div class="section-heading">
+    <div class="section-kicker">01 / Strategic Thinking</div>
+    <h2 id="strategist-heading">Strategist Intelligence Hub</h2>
+    <p>
+      Develop the ability to analyze attention, behavior, positioning,
+      information, and decisions. These systems help you understand the
+      conditions that shape outcomes.
+    </p>
+  </div>
+
+  <div class="grid">
+
+    <article class="card">
+      <div class="card-top">
+        <span class="number">01.01</span>
+        <span class="badge">Environment</span>
+      </div>
+      <h3>Cognitive Environment Design</h3>
+      <p>
+        Structure physical and digital environments to reduce unnecessary
+        decision fatigue and make productive behavior easier.
+      </p>
+      <div class="card-resource">Cognitive Systems</div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <span class="number">01.02</span>
+        <span class="badge">Attention</span>
+      </div>
+      <h3>Attention Fragmentation Control</h3>
+      <p>
+        Understand the cost of constant switching and create boundaries
+        that protect sustained attention.
+      </p>
+      <a class="card-link"
+         href="https://sites.google.com/view/pathkeeper/single-attention"
+         target="_blank" rel="noopener noreferrer">
+        Explore System →
+      </a>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <span class="number">01.03</span>
+        <span class="badge">Decision</span>
+      </div>
+      <h3>Pre-Commitment Decision Mapping</h3>
+      <p>
+        Design decision rules before emotional pressure arrives so that
+        important choices are not made entirely in the moment.
+      </p>
+      <div class="card-resource">Decision Architecture</div>
+    </article>
+
+  </div>
+</section>
+
+<div class="divider" role="separator">Leverage &amp; Positioning</div>
+
+<section class="section" aria-labelledby="leverage-heading">
+  <div class="section-heading">
+    <div class="section-kicker">02 / Resource Leverage</div>
+    <h2 id="leverage-heading">Increase the Value of Limited Resources</h2>
+    <p>
+      Examine how skills, location, resources, and combinations of
+      capabilities can change the value of an opportunity.
+    </p>
+  </div>
+
+  <div class="grid">
+
+    <article class="card">
+      <div class="card-top">
+        <span class="number">02.01</span>
+        <span class="badge">Economics</span>
+      </div>
+      <h3>Asymmetric Value Positioning</h3>
+      <p>
+        Identify actions where the potential value created is significantly
+        greater than the resources required to execute them.
+      </p>
+      <a class="card-link"
+         href="https://sites.google.com/view/pathkeeper/single-asymmetric"
+         target="_blank" rel="noopener noreferrer">
+        Explore System →
+      </a>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <span class="number">02.02</span>
+        <span class="badge">Mobility</span>
+      </div>
+      <h3>Location Power Differential Mapping</h3>
+      <p>
+        Analyze environments where the same skills, resources, or experience
+        can produce dramatically different opportunities.
+      </p>
+      <a class="card-link"
+         href="https://sites.google.com/view/pathkeeper/single-location"
+         target="_blank" rel="noopener noreferrer">
+        Explore System →
+      </a>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <span class="number">02.03</span>
+        <span class="badge">Skills</span>
+      </div>
+      <h3>Skill Rarity Engineering</h3>
+      <p>
+        Combine complementary capabilities to create a more distinctive
+        professional value proposition.
+      </p>
+      <a class="card-link"
+         href="https://sites.google.com/view/pathkeeper/skill-rarity-engineering"
+         target="_blank" rel="noopener noreferrer">
+        Explore System →
+      </a>
+    </article>
+
+  </div>
+</section>
+
+<div class="divider" role="separator">Behavioral Architecture</div>
+
+<section class="section" aria-labelledby="behavior-heading">
+  <div class="section-heading">
+    <div class="section-kicker">03 / Information &amp; Behavior</div>
+    <h2 id="behavior-heading">Understand How Information Influences Action</h2>
+    <p>
+      Improve the way you filter information, establish useful defaults,
+      and evaluate multiple possible outcomes.
+    </p>
+  </div>
+
+  <div class="grid">
+
+    <article class="card">
+      <div class="card-top">
+        <span class="number">03.01</span>
+        <span class="badge">Signal</span>
+      </div>
+      <h3>Information Quality Filtering</h3>
+      <p>
+        Create rules for deciding which information deserves attention
+        and which inputs create noise without improving decisions.
+      </p>
+      <a class="card-link"
+         href="https://sites.google.com/view/pathkeeper/link-information-quality-filtering"
+         target="_blank" rel="noopener noreferrer">
+        Explore System →
+      </a>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <span class="number">03.02</span>
+        <span class="badge">Behavior</span>
+      </div>
+      <h3>Default Action Architecture</h3>
+      <p>
+        Design environments and cues that make desired behaviors easier
+        to repeat without relying entirely on willpower.
+      </p>
+      <a class="card-link"
+         href="https://sites.google.com/view/pathkeeper/default-action-condiitioning"
+         target="_blank" rel="noopener noreferrer">
+        Explore System →
+      </a>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <span class="number">03.03</span>
+        <span class="badge">Thinking</span>
+      </div>
+      <h3>Multi-Outcome Scenario Thinking</h3>
+      <p>
+        Evaluate decisions across positive, expected, and negative futures
+        instead of depending entirely on one prediction.
+      </p>
+      <a class="card-link"
+         href="https://sites.google.com/view/pathkeeper/single-multioutcome"
+         target="_blank" rel="noopener noreferrer">
+        Explore Decision &amp; Experimentation Lab →
+      </a>
+    </article>
+
+  </div>
+</section>
+
+<!-- STARTUP CENTER -->
+
+<div class="divider" role="separator">Startup &amp; Venture Development</div>
+
+<section class="section" id="startup" aria-labelledby="startup-heading">
+  <div class="section-heading">
+    <div class="section-kicker">04 / Testing &amp; Building</div>
+    <h2 id="startup-heading">Startup &amp; Venture Development Center</h2>
+    <p>
+      Find startup programs and resources for testing or launching an idea.
+      Learn how to evaluate a problem, research customers, compare programs,
+      estimate financial needs, understand business setup, and identify
+      risks before making larger commitments.
+    </p>
+  </div>
+
+  <div class="startup-intro">
+    <div class="intro-main">
+      <h3>An idea is a starting point, not proof of a business.</h3>
+      <p>
+        A business concept becomes more credible when you can demonstrate
+        that a real problem exists, a specific customer experiences it,
+        a proposed solution is useful, and the economics have been examined.
+        Start with a small test before investing heavily in infrastructure,
+        branding, inventory, or expansion.
+      </p>
+    </div>
+
+    <div class="intro-side">
+      <h3>What to investigate</h3>
+      <ul>
+        <li>Problem and customer demand</li>
+        <li>Existing alternatives and competition</li>
+        <li>Startup costs and financial needs</li>
+        <li>Programs, accelerators, and incubators</li>
+        <li>Legal and operational requirements</li>
+        <li>Risks, milestones, and evidence</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- STARTUP PROCESS -->
+
+<section class="section" aria-labelledby="process-heading">
+  <div class="section-heading">
+    <div class="section-kicker">The Development Sequence</div>
+    <h2 id="process-heading">Six Steps From Idea to Informed Action</h2>
+    <p>
+      Each stage should produce information or evidence that helps determine
+      whether the next stage is justified.
+    </p>
+  </div>
+
+  <div class="steps-grid">
+
+    <article class="step-card">
+      <div class="step-number">1</div>
+      <h3>Identify a Problem</h3>
+      <p>
+        Describe the problem, who experiences it, how often it occurs,
+        and what people currently do to address it.
+      </p>
+    </article>
+
+    <article class="step-card">
+      <div class="step-number">2</div>
+      <h3>Research the Market</h3>
+      <p>
+        Identify potential customers, existing alternatives, competitors,
+        market conditions, and evidence of demand.
+      </p>
+    </article>
+
+    <article class="step-card">
+      <div class="step-number">3</div>
+      <h3>Test the Solution</h3>
+      <p>
+        Create a small prototype, demonstration, sample service, or
+        experiment that tests a key assumption.
+      </p>
+    </article>
+
+    <article class="step-card">
+      <div class="step-number">4</div>
+      <h3>Estimate Resources</h3>
+      <p>
+        Calculate likely startup expenses, recurring costs, equipment,
+        tools, time requirements, and funding needs.
+      </p>
+    </article>
+
+    <article class="step-card">
+      <div class="step-number">5</div>
+      <h3>Compare Programs</h3>
+      <p>
+        Research accelerators, incubators, mentorship, competitions,
+        grants, and small-business support programs.
+      </p>
+    </article>
+
+    <article class="step-card">
+      <div class="step-number">6</div>
+      <h3>Decide the Next Move</h3>
+      <p>
+        Use the evidence to decide whether to continue testing, prepare,
+        apply for support, revise the concept, or stop.
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<!-- IDEA VALIDATION ANALYZER -->
+
+<section class="section" id="idea-analyzer" aria-labelledby="analyzer-heading">
+  <div class="section-heading">
+    <div class="section-kicker">Interactive Tool / Idea Testing</div>
+    <h2 id="analyzer-heading">Idea Validation &amp; Opportunity Analyzer</h2>
+    <p>
+      Enter what you currently know about your idea. The tool checks whether
+      important areas have been considered and recommends what to investigate
+      next. This is a planning aid, not a market validation result.
+    </p>
+  </div>
+
+  <div class="analyzer">
+    <p class="analyzer-intro">
+      You do not need to have every answer. Unknown information is useful:
+      it shows where research or testing is still needed.
+    </p>
+
+    <form id="ideaForm">
+      <div class="form-grid">
+
+        <div class="field">
+          <label for="ideaName">Idea or project name</label>
+          <input id="ideaName" type="text"
+                 placeholder="Example: Local delivery service">
+        </div>
+
+        <div class="field">
+          <label for="customer">Who might use or buy it?</label>
+          <input id="customer" type="text"
+                 placeholder="Describe a specific customer group">
+        </div>
+
+        <div class="field full">
+          <label for="problem">What problem are you trying to solve?</label>
+          <textarea id="problem"
+                    placeholder="Describe the problem and why it matters."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="demand">What evidence of demand do you have?</label>
+          <select id="demand">
+            <option value="">Choose one</option>
+            <option value="0">I have not researched demand</option>
+            <option value="1">I have noticed a possible need</option>
+            <option value="2">I have spoken with potential customers</option>
+            <option value="3">People have requested or tested the solution</option>
+            <option value="4">People have paid or made a meaningful commitment</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="competition">Have you researched alternatives?</label>
+          <select id="competition">
+            <option value="">Choose one</option>
+            <option value="0">Not yet</option>
+            <option value="1">I know a few alternatives</option>
+            <option value="2">I have compared competitors and substitutes</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="costs">Have you estimated startup costs?</label>
+          <select id="costs">
+            <option value="">Choose one</option>
+            <option value="0">Not yet</option>
+            <option value="1">I have a rough estimate</option>
+            <option value="2">I have listed startup and recurring costs</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="prototype">Have you tested a prototype or sample?</label>
+          <select id="prototype">
+            <option value="">Choose one</option>
+            <option value="0">No prototype yet</option>
+            <option value="1">I have a concept or demonstration</option>
+            <option value="2">I have tested it with potential users</option>
+          </select>
+        </div>
+
+        <div class="field full">
+          <label for="biggestRisk">What is the biggest uncertainty or risk?</label>
+          <textarea id="biggestRisk"
+                    placeholder="Example: I do not know whether customers will pay enough to cover operating costs."></textarea>
+        </div>
+
+      </div>
+
+      <div class="analyzer-actions">
+        <button class="btn btn-primary" type="submit">
+          Analyze My Idea
+        </button>
+        <button class="btn btn-light" type="reset" id="resetIdea">
+          Clear Form
+        </button>
+      </div>
+    </form>
+
+    <div class="result-panel" id="ideaResult" aria-live="polite" role="region" aria-label="Idea validation results">
+      <h3>Your preliminary research assessment</h3>
+      <div class="result-score" id="ideaScore">0 / 10</div>
+      <p id="ideaSummary"></p>
+      <h3 style="margin-top:18px;">Recommended next actions</h3>
+      <ul id="ideaActions"></ul>
+      <p id="ideaReminder" style="margin-top:13px;"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ACCELERATORS AND INCUBATORS -->
+
+<section class="section" id="programs" aria-labelledby="programs-heading">
+  <div class="section-heading">
+    <div class="section-kicker">Programs &amp; Support</div>
+    <h2 id="programs-heading">Explore Accelerators, Incubators &amp; Business Support</h2>
+    <p>
+      Programs differ in their eligibility, fees, mentorship, investment
+      structure, duration, and expectations. Review the official requirements
+      before applying or sharing sensitive business information.
+    </p>
+  </div>
+
+  <div class="grid">
+
+    <article class="program-card">
+      <h3>Y Combinator</h3>
+      <p>
+        Startup accelerator. Review its application process, program
+        structure, investment terms, and expectations.
+      </p>
+      <a href="https://www.ycombinator.com/"
+         target="_blank" rel="noopener noreferrer">
+        Visit Official Website →
+      </a>
+    </article>
+
+    <article class="program-card">
+      <h3>Techstars</h3>
+      <p>
+        Startup accelerator network with programs that vary by location,
+        industry, and cohort.
+      </p>
+      <a href="https://www.techstars.com/"
+         target="_blank" rel="noopener noreferrer">
+        Visit Official Website →
+      </a>
+    </article>
+
+    <article class="program-card">
+      <h3>SCORE</h3>
+      <p>
+        Small-business mentoring, educational resources, and guidance
+        for people starting or operating a business.
+      </p>
+      <a href="https://www.score.org/"
+         target="_blank" rel="noopener noreferrer">
+        Visit Official Website →
+      </a>
+    </article>
+
+    <article class="program-card">
+      <h3>Small Business Development Centers</h3>
+      <p>
+        Business advising, planning assistance, and support for
+        entrepreneurs and small-business owners.
+      </p>
+      <a href="https://www.sba.gov/local-assistance/resource-partners/small-business-development-centers-sbdc"
+         target="_blank" rel="noopener noreferrer">
+        Find an SBDC →
+      </a>
+    </article>
+
+    <article class="program-card">
+      <h3>Founder Institute</h3>
+      <p>
+        Entrepreneur training and startup development programs.
+        Review local program availability, fees, and participation terms.
+      </p>
+      <a href="https://fi.co/"
+         target="_blank" rel="noopener noreferrer">
+        Visit Official Website →
+      </a>
+    </article>
+
+    <article class="program-card">
+      <h3>NSF I-Corps</h3>
+      <p>
+        Customer discovery and commercialization training for eligible
+        research-based innovations and teams.
+      </p>
+      <a href="https://www.nsf.gov/funding/initiatives/i-corps"
+         target="_blank" rel="noopener noreferrer">
+        Visit Official Website →
+      </a>
+    </article>
+
+  </div>
+</section>
+
+<!-- FUNDING -->
+
+<section class="section" aria-labelledby="funding-heading">
+  <div class="section-heading">
+    <div class="section-kicker">Financial Research</div>
+    <h2 id="funding-heading">Find Funding &amp; Understand Financial Needs</h2>
+    <p>
+      Funding is not one category. Different sources have different
+      eligibility rules, costs, repayment obligations, allowed uses,
+      and application requirements.
+    </p>
+  </div>
+
+  <div class="grid">
+
+    <article class="program-card">
+      <h3>U.S. Small Business Administration</h3>
+      <p>
+        Explore business funding information, loan programs, local assistance,
+        and planning resources.
+      </p>
+      <a href="https://www.sba.gov/funding-programs"
+         target="_blank" rel="noopener noreferrer">
+        Explore SBA Funding →
+      </a>
+    </article>
+
+    <article class="program-card">
+      <h3>SBIR / STTR</h3>
+      <p>
+        Research federal innovation funding programs for eligible
+        research and development projects.
+      </p>
+      <a href="https://www.sbir.gov/"
+         target="_blank" rel="noopener noreferrer">
+        Explore SBIR / STTR →
+      </a>
+    </article>
+
+    <article class="program-card">
+      <h3>Grants.gov</h3>
+      <p>
+        Search federal grant opportunities and examine applicant
+        eligibility, deadlines, and required registrations.
+      </p>
+      <a href="https://www.grants.gov/"
+         target="_blank" rel="noopener noreferrer">
+        Search Federal Grants →
+      </a>
+    </article>
+
+    <article class="program-card">
+      <h3>CDFI Fund</h3>
+      <p>
+        Learn about Community Development Financial Institutions
+        and the broader community finance ecosystem.
+      </p>
+      <a href="https://www.cdfifund.gov/"
+         target="_blank" rel="noopener noreferrer">
+        Explore CDFI Resources →
+      </a>
+    </article>
+
+  </div>
+
+  <div class="principle-panel" style="margin-top:20px;">
+    <div class="label">Funding Research Reminder</div>
+    <h2>Do not treat every funding opportunity as free money.</h2>
+    <p>
+      Check whether the source is a grant, loan, investment, prize,
+      accelerator investment, or another form of support. Review repayment,
+      equity, matching funds, reporting, restrictions, and fees before
+      accepting any terms.
+    </p>
+  </div>
+</section>
+
+<!-- BUSINESS SETUP -->
+
+<section class="section" aria-labelledby="setup-heading">
+  <div class="section-heading">
+    <div class="section-kicker">Business Foundations</div>
+    <h2 id="setup-heading">Understand Basic Business Setup</h2>
+    <p>
+      Business setup depends on the type of activity, location, industry,
+      and legal requirements. Research the requirements that apply before
+      accepting customers or making commitments.
+    </p>
+  </div>
+
+  <div class="info-grid">
+
+    <article class="info-card">
+      <h3>1. Business Structure</h3>
+      <p>
+        Compare common structures and understand how each can affect
+        ownership, liability, taxes, administration, and reporting.
+      </p>
+      <ul>
+        <li>Sole proprietorship</li>
+        <li>Partnership</li>
+        <li>Limited liability company</li>
+        <li>Corporation</li>
+        <li>Ownership and operating agreements</li>
+      </ul>
+    </article>
+
+    <article class="info-card">
+      <h3>2. Registration &amp; Compliance</h3>
+      <p>
+        Identify the registrations, permits, licenses, and compliance
+        obligations that apply to the business and its location.
+      </p>
+      <ul>
+        <li>Business name and registration</li>
+        <li>Federal, state, and local requirements</li>
+        <li>Industry-specific licensing</li>
+        <li>Insurance considerations</li>
+        <li>Recordkeeping requirements</li>
+      </ul>
+    </article>
+
+    <article class="info-card">
+      <h3>3. Financial Management</h3>
+      <p>
+        Build a basic understanding of how money enters, leaves,
+        and remains available to operate the business.
+      </p>
+      <ul>
+        <li>Startup budget</li>
+        <li>Recurring operating costs</li>
+        <li>Revenue and pricing assumptions</li>
+        <li>Cash-flow planning</li>
+        <li>Tax and bookkeeping preparation</li>
+      </ul>
+    </article>
+
+    <article class="info-card">
+      <h3>4. Operations &amp; Technology</h3>
+      <p>
+        Determine what is needed to deliver the product or service
+        consistently and manage customer relationships.
+      </p>
+      <ul>
+        <li>Tools and equipment</li>
+        <li>Suppliers and service providers</li>
+        <li>Customer communication</li>
+        <li>Delivery and fulfillment</li>
+        <li>Data protection and security</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<!-- RISK ASSESSMENT -->
+
+<section class="section" aria-labelledby="risk-heading">
+  <div class="section-heading">
+    <div class="section-kicker">Risk &amp; Resilience</div>
+    <h2 id="risk-heading">Evaluate Risks Before Increasing Commitment</h2>
+    <p>
+      Identify what could prevent the idea from working, how serious
+      the consequences might be, and what smaller action could reduce
+      uncertainty.
+    </p>
+  </div>
+
+  <div class="grid">
+
+    <article class="card">
+      <div class="card-top">
+        <span class="number">RISK 01</span>
+        <span class="badge">Market</span>
+      </div>
+      <h3>Market Risk</h3>
+      <p>
+        Customers may not experience the problem as described, may not
+        want the proposed solution, or may prefer existing alternatives.
+      </p>
+      <div class="card-resource">
+        Test: customer interviews and small demand experiments.
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <span class="number">RISK 02</span>
+        <span class="badge">Financial</span>
+      </div>
+      <h3>Financial Risk</h3>
+      <p>
+        Costs may exceed estimates, revenue may arrive later than expected,
+        or the business may require more working capital.
+      </p>
+      <div class="card-resource">
+        Test: cost estimates, pricing research, and cash-flow scenarios.
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <span class="number">RISK 03</span>
+        <span class="badge">Operational</span>
+      </div>
+      <h3>Operational Risk</h3>
+      <p>
+        Suppliers, technology, staffing, delivery, quality, or compliance
+        problems may interfere with the ability to serve customers.
+      </p>
+      <div class="card-resource">
+        Test: a small operating process or delivery simulation.
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- APPLICATION PREPARATION -->
+
+<section class="section" aria-labelledby="application-heading">
+  <div class="section-heading">
+    <div class="section-kicker">Application Preparation</div>
+    <h2 id="application-heading">Prepare Before Applying to a Program</h2>
+    <p>
+      An application should communicate what you are building, what
+      evidence supports it, what you need, and why a particular program
+      is relevant.
+    </p>
+  </div>
+
+  <div class="application-grid">
+
+    <article class="application-card">
+      <h3>Problem &amp; Customer</h3>
+      <p>
+        Explain the problem, identify the intended customer, and provide
+        evidence that the problem matters.
+      </p>
+    </article>
+
+    <article class="application-card">
+      <h3>Solution &amp; Differentiation</h3>
+      <p>
+        Describe the solution, alternatives, and why your approach
+        may be useful or meaningfully different.
+      </p>
+    </article>
+
+    <article class="application-card">
+      <h3>Progress &amp; Evidence</h3>
+      <p>
+        Include prototypes, tests, customer feedback, early results,
+        research, or other relevant evidence.
+      </p>
+    </article>
+
+    <article class="application-card">
+      <h3>Financial Needs</h3>
+      <p>
+        Explain what resources are needed, how funds would be used,
+        and what assumptions support the estimate.
+      </p>
+    </article>
+
+    <article class="application-card">
+      <h3>Team &amp; Capabilities</h3>
+      <p>
+        Identify the capabilities already available and the important
+        gaps that need to be filled.
+      </p>
+    </article>
+
+    <article class="application-card">
+      <h3>Milestones &amp; Risks</h3>
+      <p>
+        Present realistic next steps, measurable milestones, key risks,
+        and how you intend to test important assumptions.
+      </p>
+    </article>
+
+  </div>
+</section>
+
+<!-- READINESS CHECKLIST -->
+
+<section class="section" id="readiness" aria-labelledby="readiness-heading">
+  <div class="section-heading">
+    <div class="section-kicker">Interactive Planning Tool</div>
+    <h2 id="readiness-heading">Startup Readiness Checklist</h2>
+    <p>
+      Check the items you have completed or researched. Your progress
+      updates automatically. You can also download your checklist and
+      current notes as a text file.
+    </p>
+  </div>
+
+  <div class="checklist-panel">
+    <div class="checklist-top">
+      <h3>Development Progress</h3>
+      <div class="progress-text" id="progressText" role="status" aria-live="polite">0 of 10 completed</div>
+    </div>
+
+    <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Startup readiness progress">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <div class="checklist" id="startupChecklist">
+
+      <label class="check-item">
+        <input type="checkbox" value="Problem identified">
+        <span>I have clearly described the problem.</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox" value="Customer identified">
+        <span>I have identified a specific customer group.</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox" value="Demand researched">
+        <span>I have researched demand or spoken with potential customers.</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox" value="Competition researched">
+        <span>I have compared competitors and alternatives.</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox" value="Solution tested">
+        <span>I have tested a sample, prototype, or small experiment.</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox" value="Costs estimated">
+        <span>I have estimated startup and recurring costs.</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox" value="Funding needs reviewed">
+        <span>I have identified potential funding needs and sources.</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox" value="Business requirements researched">
+        <span>I have researched relevant business setup requirements.</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox" value="Risks identified">
+        <span>I have identified important risks and uncertainties.</span>
+      </label>
+
+      <label class="check-item">
+        <input type="checkbox" value="Milestones planned">
+        <span>I have defined measurable next steps and milestones.</span>
+      </label>
+
+    </div>
+
+    <div class="field" style="margin-top:20px;">
+      <label for="startupNotes">My research notes and next steps</label>
+      <textarea id="startupNotes"
+        placeholder="Record what you learned, what remains uncertain, and what you plan to investigate next."></textarea>
+    </div>
+
+    <div class="checklist-actions">
+      <button class="btn btn-primary" id="downloadPlan" type="button">
+        Download Startup Plan
+      </button>
+
+      <button class="btn btn-light" id="resetChecklist" type="button">
+        Reset Checklist
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL PRINCIPLE -->
+
+<section class="closing" aria-labelledby="closing-heading">
+  <div class="closing-label">Strategic Principle</div>
+  <h2 id="closing-heading">
+    A better opportunity is only useful when it fits the person,
+    the resources, and the situation.
+  </h2>
+  <p>
+    Do not confuse movement with progress. Research before committing.
+    Test before scaling. Understand the cost of an opportunity as well
+    as its potential value. Build evidence that helps you make the next
+    decision with greater clarity.
+  </p>
+</section>
+
+</main>
+
+<footer role="contentinfo">
+  <strong>PathKeeper</strong> · Think clearly. Analyze deeply. Test carefully. Build deliberately.
+</footer>
+
+<script>
+/* =========================================================
+   IDEA VALIDATION ANALYZER
+========================================================= */
+
+const ideaForm = document.getElementById("ideaForm");
+const ideaResult = document.getElementById("ideaResult");
+
+ideaForm.addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const ideaName = document.getElementById("ideaName").value.trim();
+  const customer = document.getElementById("customer").value.trim();
+  const problem = document.getElementById("problem").value.trim();
+  const demand = document.getElementById("demand").value;
+  const competition = document.getElementById("competition").value;
+  const costs = document.getElementById("costs").value;
+  const prototype = document.getElementById("prototype").value;
+  const biggestRisk = document.getElementById("biggestRisk").value.trim();
+
+  let score = 0;
+  let actions = [];
+
+  if (problem.length > 15) {
+    score += 1;
+  } else {
+    actions.push("Write a clearer description of the problem and who experiences it.");
+  }
+
+  if (customer.length > 3) {
+    score += 1;
+  } else {
+    actions.push("Identify a specific customer group instead of describing everyone as a potential customer.");
+  }
+
+  if (demand !== "") {
+    score += Number(demand);
+  } else {
+    actions.push("Research whether people experience the problem and how they currently address it.");
+  }
+
+  if (competition !== "") {
+    score += Number(competition);
+  } else {
+    actions.push("Compare competitors, substitutes, and existing ways people solve the problem.");
+  }
+
+  if (costs !== "") {
+    score += Number(costs);
+  } else {
+    actions.push("Estimate startup expenses and recurring operating costs.");
+  }
+
+  if (prototype !== "") {
+    score += Number(prototype);
+  } else {
+    actions.push("Consider a small prototype, demonstration, or sample test.");
+  }
+
+  if (biggestRisk.length < 8) {
+    actions.push("Write down the biggest uncertainty that could prevent the idea from working.");
+  }
+
+  const maximum = 10;
+  const percentage = Math.round((score / maximum) * 100);
+
+  let summary = "";
+
+  if (score <= 3) {
+    summary = "Early exploration stage. Focus on understanding the problem, customer, and demand before investing significant resources.";
+  } else if (score <= 6) {
+    summary = "Research and testing stage. Some important areas have been considered, but additional evidence is needed.";
+  } else {
+    summary = "More developed planning stage. Continue testing assumptions, reviewing costs, and checking whether evidence supports the next commitment.";
+  }
+
+  if (actions.length === 0) {
+    actions.push("Review your assumptions and identify the next measurable milestone.");
+    actions.push("Document what evidence would justify a larger commitment.");
+  }
+
+  document.getElementById("ideaScore").textContent =
+    score + " / " + maximum;
+
+  document.getElementById("ideaSummary").textContent =
+    (ideaName ? ideaName + ": " : "") + summary;
+
+  const actionList = document.getElementById("ideaActions");
+  actionList.innerHTML = "";
+
+  actions.forEach(function(action) {
+    const item = document.createElement("li");
+    item.textContent = action;
+    actionList.appendChild(item);
+  });
+
+  document.getElementById("ideaReminder").textContent =
+    "Assessment coverage: " + percentage +
+    "%. This score reflects the information entered, not proof of market demand, profitability, or business viability.";
+
+  ideaResult.classList.add("show");
+  ideaResult.scrollIntoView({behavior:"smooth", block:"nearest"});
+});
+
+document.getElementById("resetIdea").addEventListener("click", function() {
+  ideaResult.classList.remove("show");
+});
+
+/* =========================================================
+   STARTUP READINESS CHECKLIST
+========================================================= */
+
+const checklist = document.getElementById("startupChecklist");
+const checkboxes = checklist.querySelectorAll('input[type="checkbox"]');
+const progressFill = document.getElementById("progressFill");
+const progressText = document.getElementById("progressText");
+
+function updateProgress() {
+  const completed = Array.from(checkboxes).filter(function(box) {
+    return box.checked;
+  }).length;
+
+  const total = checkboxes.length;
+  const percentage = total ? (completed / total) * 100 : 0;
+
+  progressFill.style.width = percentage + "%";
+  progressText.textContent = completed + " of " + total + " completed";
+
+  const progressbar = progressFill.parentElement;
+  if (progressbar && progressbar.getAttribute("role") === "progressbar") {
+    progressbar.setAttribute("aria-valuenow", Math.round(percentage));
+  }
+}
+
+checkboxes.forEach(function(box) {
+  box.addEventListener("change", updateProgress);
+});
+
+document.getElementById("resetChecklist").addEventListener("click", function() {
+  checkboxes.forEach(function(box) {
+    box.checked = false;
+  });
+
+  document.getElementById("startupNotes").value = "";
+  updateProgress();
+});
+
+/* =========================================================
+   DOWNLOAD STARTUP PLAN
+========================================================= */
+
+document.getElementById("downloadPlan").addEventListener("click", function() {
+  const lines = [];
+
+  lines.push("PATHKEEPER — STARTUP DEVELOPMENT PLAN");
+  lines.push("======================================");
+  lines.push("Generated: " + new Date().toLocaleDateString());
+  lines.push("");
+
+  lines.push("IDEA INFORMATION");
+  lines.push("----------------");
+  lines.push("Idea: " + (document.getElementById("ideaName").value || "Not entered"));
+  lines.push("Customer: " + (document.getElementById("customer").value || "Not entered"));
+  lines.push("Problem: " + (document.getElementById("problem").value || "Not entered"));
+  lines.push("Biggest risk: " + (document.getElementById("biggestRisk").value || "Not entered"));
+  lines.push("");
+
+  lines.push("IDEA ANALYZER RESPONSES");
+  lines.push("-----------------------");
+  lines.push("Demand: " + (document.getElementById("demand").selectedOptions[0].text || "Not entered"));
+  lines.push("Competition: " + (document.getElementById("competition").selectedOptions[0].text || "Not entered"));
+  lines.push("Costs: " + (document.getElementById("costs").selectedOptions[0].text || "Not entered"));
+  lines.push("Prototype: " + (document.getElementById("prototype").selectedOptions[0].text || "Not entered"));
+  lines.push("");
+
+  lines.push("READINESS CHECKLIST");
+  lines.push("-------------------");
+
+  checkboxes.forEach(function(box) {
+    lines.push((box.checked ? "[X] " : "[ ] ") + box.value);
+  });
+
+  lines.push("");
+  lines.push("RESEARCH NOTES & NEXT STEPS");
+  lines.push("---------------------------");
+  lines.push(document.getElementById("startupNotes").value || "No notes entered.");
+  lines.push("");
+
+  lines.push("RECOMMENDED DEVELOPMENT SEQUENCE");
+  lines.push("--------------------------------");
+  lines.push("1. Identify and describe the problem.");
+  lines.push("2. Research customers and demand.");
+  lines.push("3. Compare existing alternatives.");
+  lines.push("4. Test a small solution or prototype.");
+  lines.push("5. Estimate startup and recurring costs.");
+  lines.push("6. Research programs and funding options.");
+  lines.push("7. Review legal, operational, and financial requirements.");
+  lines.push("8. Identify risks and define measurable milestones.");
+  lines.push("");
+  lines.push("Reminder: This plan is a research and planning aid. It does not establish legal, financial, or market viability.");
+
+  const content = lines.join("\n");
+  const blob = new Blob([content], {type:"text/plain;charset=utf-8"});
+  const url = URL.createObjectURL(blob);
+
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "PathKeeper-Startup-Development-Plan.txt";
+
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+
+  URL.revokeObjectURL(url);
+});
+
+updateProgress();
+</script>
+
+</body>
+</html>
